@@ -1,0 +1,492 @@
+{
+  "app": {
+    "title": "النماذج الاسترشادية",
+    "grade": "الصف الثالث الإعدادي",
+    "year": "٢٠٢٦ / ٢٠٢٧",
+    "term": "الترم الأول",
+    "updated": "2026-12-20"
+  },
+  "subjects": [
+    {
+      "id": "arabic",
+      "name": "اللغة العربية",
+      "short": "عربي",
+      "emoji": "📖",
+      "tile": "عر",
+      "color": "#0f766e",
+      "source": "المدرس بوك — تجميع أ/ فرج خشب",
+      "source_url": "https://www.modrsbook.com/preparatory-3/term-1/arabic",
+      "questions": 14,
+      "models": [
+        {
+          "n": 1,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/arabic/model-1-paper.pdf",
+          "questions": 14,
+          "answer": "assets/pdf/arabic/model-1-answer.pdf"
+        },
+        {
+          "n": 2,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/arabic/model-2-paper.pdf",
+          "questions": 14,
+          "answer": "assets/pdf/arabic/model-2-answer.pdf"
+        },
+        {
+          "n": 3,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/arabic/model-3-paper.pdf",
+          "questions": 14,
+          "answer": "assets/pdf/arabic/model-3-answer.pdf"
+        },
+        {
+          "n": 4,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/arabic/model-4-paper.pdf",
+          "questions": 14,
+          "answer": "assets/pdf/arabic/model-4-answer.pdf"
+        },
+        {
+          "n": 5,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/arabic/model-5-paper.pdf",
+          "questions": 14,
+          "answer": "assets/pdf/arabic/model-5-answer.pdf"
+        },
+        {
+          "n": 6,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/arabic/model-6-paper.pdf",
+          "questions": 14,
+          "answer": "assets/pdf/arabic/model-6-answer.pdf"
+        },
+        {
+          "n": 7,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/arabic/model-7-paper.pdf",
+          "questions": 14,
+          "answer": "assets/pdf/arabic/model-7-answer.pdf"
+        },
+        {
+          "n": 8,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/arabic/model-8-paper.pdf",
+          "questions": 14,
+          "answer": "assets/pdf/arabic/model-8-answer.pdf"
+        },
+        {
+          "n": 9,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/arabic/model-9-paper.pdf",
+          "questions": 14,
+          "answer": "assets/pdf/arabic/model-9-answer.pdf"
+        },
+        {
+          "n": 10,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/arabic/model-10-paper.pdf",
+          "questions": 14,
+          "answer": "assets/pdf/arabic/model-10-answer.pdf"
+        },
+        {
+          "n": 11,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/arabic/model-11-paper.pdf",
+          "questions": 14,
+          "answer": "assets/pdf/arabic/model-11-answer.pdf"
+        }
+      ],
+      "status": "ready",
+      "note": "١١ نموذج + إجابة كل نموذج"
+    },
+    {
+      "id": "english",
+      "name": "اللغة الإنجليزية",
+      "short": "إنجليزي",
+      "emoji": "🇬🇧",
+      "tile": "EN",
+      "color": "#1d4ed8",
+      "source": "المدرس بوك — ١١ نموذج من وزارة التربية والتعليم",
+      "source_url": "https://www.modrsbook.com/preparatory-3/term-1/english",
+      "questions": 20,
+      "models": [
+        {
+          "n": 1,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/english/model-1-paper.pdf",
+          "questions": 20,
+          "answer": "assets/pdf/english/model-1-answer.pdf"
+        },
+        {
+          "n": 2,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/english/model-2-paper.pdf",
+          "questions": 20,
+          "answer": "assets/pdf/english/model-2-answer.pdf"
+        },
+        {
+          "n": 3,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/english/model-3-paper.pdf",
+          "questions": 20,
+          "answer": "assets/pdf/english/model-3-answer.pdf"
+        },
+        {
+          "n": 4,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/english/model-4-paper.pdf",
+          "questions": 20,
+          "answer": "assets/pdf/english/model-4-answer.pdf"
+        },
+        {
+          "n": 5,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/english/model-5-paper.pdf",
+          "questions": 20,
+          "answer": "assets/pdf/english/model-5-answer.pdf"
+        },
+        {
+          "n": 6,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/english/model-6-paper.pdf",
+          "questions": 20,
+          "answer": "assets/pdf/english/model-6-answer.pdf"
+        },
+        {
+          "n": 7,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/english/model-7-paper.pdf",
+          "questions": 20,
+          "answer": "assets/pdf/english/model-7-answer.pdf"
+        },
+        {
+          "n": 8,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/english/model-8-paper.pdf",
+          "questions": 20,
+          "answer": "assets/pdf/english/model-8-answer.pdf"
+        },
+        {
+          "n": 9,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/english/model-9-paper.pdf",
+          "questions": 20,
+          "answer": "assets/pdf/english/model-9-answer.pdf"
+        },
+        {
+          "n": 10,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/english/model-10-paper.pdf",
+          "questions": 20,
+          "answer": "assets/pdf/english/model-10-answer.pdf"
+        },
+        {
+          "n": 11,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/english/model-11-paper.pdf",
+          "questions": 20,
+          "answer": "assets/pdf/english/model-11-answer.pdf"
+        }
+      ],
+      "status": "ready",
+      "note": "١١ نموذج + Answer Key"
+    },
+    {
+      "id": "french",
+      "name": "الفرنساوي",
+      "short": "فرنساوي",
+      "emoji": "🇫🇷",
+      "tile": "FR",
+      "color": "#7c3aed",
+      "source": "",
+      "source_url": "",
+      "questions": 15,
+      "models": [],
+      "status": "pending",
+      "note": "تحت الإضافة — مفيش نماذج وزارة متحققة للفرنساوي الترم الأول ٢٠٢٦/٢٠٢٧ لحد دلوقتي"
+    },
+    {
+      "id": "connect",
+      "name": "Connect Plus",
+      "short": "Connect",
+      "emoji": "🗣️",
+      "tile": "C+",
+      "color": "#0891b2",
+      "source": "",
+      "source_url": "",
+      "questions": 20,
+      "models": [],
+      "status": "pending",
+      "note": "تحت الإضافة — مفيش نماذج استرشادية منشورة لـ Connect Plus"
+    },
+    {
+      "id": "math",
+      "name": "الرياضيات",
+      "short": "رياضة",
+      "emoji": "➗",
+      "tile": "ري",
+      "color": "#b45309",
+      "source": "الملف اللي بعته (مدموج)",
+      "source_url": "",
+      "questions": 20,
+      "models": [
+        {
+          "n": 1,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/math/model-1-paper.pdf",
+          "questions": 20,
+          "answer": "assets/pdf/math/model-1-answer.pdf"
+        },
+        {
+          "n": 2,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/math/model-2-paper.pdf",
+          "questions": 20,
+          "answer": "assets/pdf/math/model-2-answer.pdf"
+        },
+        {
+          "n": 3,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/math/model-3-paper.pdf",
+          "questions": 20,
+          "answer": "assets/pdf/math/model-3-answer.pdf"
+        },
+        {
+          "n": 4,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/math/model-4-paper.pdf",
+          "questions": 20,
+          "answer": "assets/pdf/math/model-4-answer.pdf"
+        },
+        {
+          "n": 5,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/math/model-5-paper.pdf",
+          "questions": 20,
+          "answer": "assets/pdf/math/model-5-answer.pdf"
+        },
+        {
+          "n": 6,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/math/model-6-paper.pdf",
+          "questions": 20,
+          "answer": "assets/pdf/math/model-6-answer.pdf"
+        }
+      ],
+      "original": {
+        "label": "الملف المدموج الأصلي (٦ نماذج + الإجابات)",
+        "path": "assets/pdf/original/math-3prep-2027-merged.pdf"
+      },
+      "status": "ready",
+      "note": "٦ نماذج + نموذج إجابة"
+    },
+    {
+      "id": "science",
+      "name": "العلوم",
+      "short": "علوم",
+      "emoji": "🔬",
+      "tile": "عل",
+      "color": "#15803d",
+      "source": "المدرس بوك — نماذج استرشادية + نماذج الإجابة",
+      "source_url": "https://www.modrsbook.com/preparatory-3/term-1/science",
+      "questions": 20,
+      "models": [
+        {
+          "n": 1,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/science/model-1-paper.pdf",
+          "questions": 20,
+          "answer": "assets/pdf/science/model-1-answer.pdf"
+        },
+        {
+          "n": 2,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/science/model-2-paper.pdf",
+          "questions": 20,
+          "answer": "assets/pdf/science/model-2-answer.pdf"
+        },
+        {
+          "n": 3,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/science/model-3-paper.pdf",
+          "questions": 20,
+          "answer": "assets/pdf/science/model-3-answer.pdf"
+        }
+      ],
+      "status": "ready",
+      "note": "٣ نماذج + إجاباتها"
+    },
+    {
+      "id": "social",
+      "name": "الدراسات الاجتماعية",
+      "short": "دراسات",
+      "emoji": "🌍",
+      "tile": "در",
+      "color": "#9a3412",
+      "source": "الملف اللي بعته (١٠ نماذج) + إجابات من تجميع الوزارة",
+      "source_url": "https://www.modrsbook.com/preparatory-3/term-1/social-studies",
+      "questions": 28,
+      "models": [
+        {
+          "n": 1,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/social/model-1-paper.pdf",
+          "questions": 28,
+          "answer": "assets/pdf/social/model-1-answer.pdf"
+        },
+        {
+          "n": 2,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/social/model-2-paper.pdf",
+          "questions": 28,
+          "answer": "assets/pdf/social/model-2-answer.pdf"
+        },
+        {
+          "n": 3,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/social/model-3-paper.pdf",
+          "questions": 28,
+          "answer": "assets/pdf/social/model-3-answer.pdf"
+        },
+        {
+          "n": 4,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/social/model-4-paper.pdf",
+          "questions": 28,
+          "answer": "assets/pdf/social/model-4-answer.pdf"
+        },
+        {
+          "n": 5,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/social/model-5-paper.pdf",
+          "questions": 28,
+          "answer": "assets/pdf/social/model-5-answer.pdf"
+        },
+        {
+          "n": 6,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/social/model-6-paper.pdf",
+          "questions": 28,
+          "answer": "assets/pdf/social/model-6-answer.pdf"
+        },
+        {
+          "n": 7,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/social/model-7-paper.pdf",
+          "questions": 28,
+          "answer": "assets/pdf/social/model-7-answer.pdf"
+        },
+        {
+          "n": 8,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/social/model-8-paper.pdf",
+          "questions": 28,
+          "answer": "assets/pdf/social/model-8-answer.pdf"
+        },
+        {
+          "n": 9,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/social/model-9-paper.pdf",
+          "questions": 28,
+          "answer": "assets/pdf/social/model-9-answer.pdf"
+        },
+        {
+          "n": 10,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/social/model-10-paper.pdf",
+          "questions": 28
+        }
+      ],
+      "original": {
+        "label": "الملف الأصلي كامل (١٠ نماذج)",
+        "path": "assets/pdf/original/social-3prep-models.pdf"
+      },
+      "status": "ready",
+      "note": "١٠ نماذج — الإجابات للنماذج ١–٩"
+    },
+    {
+      "id": "deen",
+      "name": "الدين",
+      "short": "دين",
+      "emoji": "🕌",
+      "tile": "دي",
+      "color": "#065f46",
+      "source": "الرواحل التعليمية + Mr. Mohamed Said + نذاكر",
+      "source_url": "https://www.modrsbook.com/preparatory-3/term-1/religion",
+      "questions": 20,
+      "models": [
+        {
+          "n": 1,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/deen/model-1-paper.pdf",
+          "questions": 20
+        },
+        {
+          "n": 2,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/deen/model-2-paper.pdf",
+          "questions": 20
+        },
+        {
+          "n": 3,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/deen/model-3-paper.pdf",
+          "questions": 20,
+          "answer": "assets/pdf/deen/model-3-answer.pdf"
+        }
+      ],
+      "status": "ready",
+      "note": "٣ نماذج — إجابة النموذج ٣ بس"
+    },
+    {
+      "id": "ict",
+      "name": "الكمبيوتر وتكنولوجيا المعلومات",
+      "short": "كمبيوتر",
+      "emoji": "💻",
+      "tile": "كم",
+      "color": "#4338ca",
+      "source": "المدرس بوك — نماذج استرشادية بالإجابات",
+      "source_url": "https://www.modrsbook.com/preparatory-3/term-1/ict",
+      "questions": 13,
+      "models": [
+        {
+          "n": 1,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/ict/model-1-paper.pdf",
+          "questions": 13,
+          "answer": "assets/pdf/ict/model-1-answer.pdf"
+        },
+        {
+          "n": 2,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/ict/model-2-paper.pdf",
+          "questions": 13,
+          "answer": "assets/pdf/ict/model-2-answer.pdf"
+        },
+        {
+          "n": 3,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/ict/model-3-paper.pdf",
+          "questions": 13,
+          "answer": "assets/pdf/ict/model-3-answer.pdf"
+        },
+        {
+          "n": 4,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/ict/model-4-paper.pdf",
+          "questions": 13,
+          "answer": "assets/pdf/ict/model-4-answer.pdf"
+        },
+        {
+          "n": 5,
+          "added": "2026-12-20",
+          "paper": "assets/pdf/ict/model-5-paper.pdf",
+          "questions": 13,
+          "answer": "assets/pdf/ict/model-5-answer.pdf"
+        }
+      ],
+      "status": "ready",
+      "note": "٥ نماذج + إجاباتها"
+    }
+  ]
+}
