@@ -273,12 +273,8 @@
           "answer": "assets/pdf/math/model-6-answer.pdf"
         }
       ],
-      "original": {
-        "label": "الملف المدموج الأصلي (٦ نماذج + الإجابات)",
-        "path": "assets/pdf/original/math-3prep-2027-merged.pdf"
-      },
       "status": "ready",
-      "note": "٦ نماذج + نموذج إجابة"
+      "note": "٦ نماذج + نموذج إجابة الملف المدموج الأصلي (١٥ ميجا) مش متاح على اللينك دلوقتي بسبب حد الحجم — النماذج الستة وإجاباتها كلها متاحة تحت."
     },
     {
       "id": "science",
